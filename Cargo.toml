@@ -1,0 +1,12 @@
+[package]
+name = "rust-clean"
+version = "0.7.0"
+edition = "2021"
+description = "Clean Rust build artifacts and Cargo caches safely"
+license = "MIT"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+codegen-units = 1
