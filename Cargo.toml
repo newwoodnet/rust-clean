@@ -3,7 +3,9 @@ name = "rust-clean"
 version = "0.7.0"
 edition = "2021"
 description = "Clean Rust build artifacts and Cargo caches safely"
-license = "MIT"
+# MIT + No Capture License (MITNC-1.1)，完整文本见 LICENSE。
+# 按 MITNC 官方说明，Cargo 使用 license-file，不写 license（crates.io 不接受 LicenseRef-*）。
+license-file = "LICENSE"
 
 [profile.release]
 opt-level = "z"

@@ -1,5 +1,7 @@
 # rust-clean
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 安全清理 Rust 构建产物（`target/`）与 Cargo 全局缓存的小工具，零外部依赖。
 
 ## 安装
@@ -132,3 +134,13 @@ rust-clean -v                    # 查看版本（也可用 -V 或 --version）
 
 - 只删除含 `Cargo.toml` 的项目的 `target/` 以及 Cargo 标准缓存目录；不跟随、不删除符号链接。
 - 交互菜单中所有删除操作都会先展示风险与损失，并要求输入 `y` 确认。
+
+## 许可证
+
+本项目采用 **MIT + No Capture License (MITNC-1.1)**，SPDX 标识符：`LicenseRef-MITNC-1.1`，完整文本见根目录 [`LICENSE`](LICENSE)。
+
+- 对非 Excluded Party（例如个人、普通公司、研究者）：和 MIT 一样可以自由使用、复制、修改、合并、发布、分发、再许可和销售，商业使用和 fork 都免费。
+- 对满足 MITNC-1.1 第 2(a) 条定义的 **Excluded Party**（训练/委托训练通用或前沿 AI 模型，同时对公众限制科研、却对内部或少数 VIP 开放同等能力的机构，及其受控集团、代理与相关服务）：不授予任何权利，并保留所有文本与数据挖掘权利（含欧盟 2019/790 指令第 4(3) 条）；违反第 1、2 条会导致授权终止。停止相关行为并连续 30 天可公开验证地改正后，权利自动恢复。
+- 这是 **source-available** 许可证，不是 OSI 开源许可证（GitHub 上会显示为 `Other`）。
+- 再分发时请保留 `LICENSE` 全文、版权声明和 SPDX 标识符。
+- 许可证原文与说明：<https://github.com/the-shop/mitnc>（本项目的 `LICENSE` 只把版权人替换为 `rust-clean contributors`，其余文本与上游 v1.1 一致）。
