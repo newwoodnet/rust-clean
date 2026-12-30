@@ -4,10 +4,16 @@
 
 ## 安装
 
+需要本机已安装 Rust（`cargo`）。
+
 ```powershell
-cd "C:\Users\atenl\Documents\Default Project\rust-clean"
+git clone https://github.com/<你的用户名>/rust-clean.git
+cd rust-clean
 cargo build --release
+
+# 把生成的 exe 放到任意一个在 PATH 中的目录，例如：
 copy target\release\rust-clean.exe "$env:USERPROFILE\.cargo\bin\rust-clean.exe"
+# 或者放到自定义目录（如 D:\Tools）后把该目录加入用户 PATH
 ```
 
 ## 使用方式一：交互式菜单（推荐）
@@ -21,14 +27,14 @@ rust-clean
 也可以在命令后面直接带一个目录，进入菜单时就把该目录作为当前目录：
 
 ```powershell
-rust-clean "C:\Users\atenl\Documents\ChatGPT\AI Martial Arts Academy V2.0\AMA-Lab"
+rust-clean "D:\code\my-project"
 ```
 
-支持相对路径和绝对路径；相对路径以运行命令时所在的目录为基准，例如当前在 `C:\Users\atenl`：
+支持相对路径和绝对路径；相对路径以运行命令时所在的目录为基准。例如当前在 `D:\code`：
 
 ```powershell
-rust-clean '.\Documents\ChatGPT\AI Martial Arts Academy V2.0\AMA-Lab'
-rust-clean 'Documents\ChatGPT\AI Martial Arts Academy V2.0\AMA-Lab'    # 开头的 .\ 可省略
+rust-clean '.\my-project'      # 等价写法
+rust-clean 'my-project'        # 开头的 .\ 可省略
 ```
 
 也可以先 `cd` 进目录再运行 `rust-clean`（或 `rust-clean .`）。
